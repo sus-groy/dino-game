@@ -1,0 +1,32 @@
+# Build directories & CMake/qmake artifacts
+build/
+cmake-build-*/
+.qtcreator/
+*.pro.user*
+CMakeLists.txt.user*
+.qmake.stash
+Makefile*
+*.o
+*.obj
+*.moc
+moc_*
+ui_*
+qrc_*
+
+# Report, LaTeX & media assets
+report/
+recording.mp4
+*.mp4
+*.pdf
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
